@@ -43,9 +43,11 @@ export default async function BayPage({
       <Banners code={one(sp.e)} notice={one(sp.n)} settings={settings} />
       <p className="kicker">One-hour blocks</p>
       <h1>{bay.name}</h1>
-      <p className="fine">
-        {dayCount} of {settings.maxPerDay} used today. {weekCount} of {settings.maxPerWeek} used this week (Monday through Sunday).
-      </p>
+      {settings.maxPerDay < 50 ? (
+        <p className="fine">
+          {dayCount} of {settings.maxPerDay} used today. {weekCount} of {settings.maxPerWeek} used this week (Monday through Sunday).
+        </p>
+      ) : null}
       {atDay ? (
         <p className="banner info">
           This account already has {settings.maxPerDay} booking{settings.maxPerDay === 1 ? "" : "s"} on this day.

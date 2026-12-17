@@ -140,6 +140,7 @@ main { flex: 1; padding: 1.1rem 0 1.4rem; }
 .banner.bad { background: var(--bad-bg); color: var(--bad); }
 .banner.good { background: var(--good-bg); color: var(--good); }
 .banner.info { background: var(--warn-bg); color: var(--ink); }
+.banner.rule { margin: 0; border-left: 4px solid var(--gold); font-weight: 600; }
 
 label { display: grid; gap: 0.3rem; font-weight: 600; }
 input, select {
