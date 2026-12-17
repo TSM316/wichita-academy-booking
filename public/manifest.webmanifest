@@ -1,0 +1,14 @@
+{
+  "name": "First Tee Junior Academy Bay Booking",
+  "short_name": "Bay Booking",
+  "description": "Book a practice bay at the First Tee Junior Academy in Wichita.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#1c4534",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
